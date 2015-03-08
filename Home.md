@@ -37,3 +37,12 @@
                     // code
                 }
             }
+
+## Event Invitations
+
+            let currentUser = PFUser.currentUser() as User
+            currentUser.invitationsWithCompletion { (events, error) -> Void in
+                if error == nil {
+                    // code
+                }
+            }
