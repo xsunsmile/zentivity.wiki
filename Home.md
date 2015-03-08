@@ -2,6 +2,8 @@
 
 
         var user = User()
+        user.username = "Ehuang"
+        user.password = "123456"
         
         user.signUpInBackgroundWithBlock { (success, error) -> Void in
             // code
