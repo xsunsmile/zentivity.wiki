@@ -28,3 +28,12 @@
         event.saveWithCompletion { (success, error) -> () in
             // code
         }
+
+## Hosted Events
+
+            let currentUser = PFUser.currentUser() as User
+            currentUser.hostedEventsWithCompletion { (events: [Event], error: NSError!) -> Void in
+                if error == nil {
+                    // code
+                }
+            }
