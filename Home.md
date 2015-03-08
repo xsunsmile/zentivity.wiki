@@ -32,7 +32,10 @@
 ## Events
 
         let currentUser = currentUser as User
-        let type = "admin" // Supported types ["admin", "invited", "confirmed", "declined"]
+        
+        // Supported types ["admin", "invited", "confirmed", "declined"]
+        let type = "admin" 
+        
         currentUser.eventsWithCompletion(type) { (events, error) -> Void in
             if error == nil {
                 // code
