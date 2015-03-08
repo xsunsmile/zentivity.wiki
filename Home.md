@@ -38,7 +38,9 @@
         
         currentUser.eventsWithCompletion(type) { (events, error) -> Void in
             if error == nil {
-                // code
-                println(events)
+                let events = events as [Event]
+                for event in events {
+                    println(event)
+                }
             }
         }
