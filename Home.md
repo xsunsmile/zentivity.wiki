@@ -54,4 +54,11 @@
         event.addPhotoWithCompletion(image!, { (success, error) -> Void in
             // code
         })
-        
+
+## Create Comment
+
+        let text = "This event sucked!"
+
+        event.addCommentWithCompletion(text, { (success, error) -> Void in
+            // code
+        })
