@@ -32,7 +32,7 @@
 ## Hosted Events
 
             let currentUser = PFUser.currentUser() as User
-            currentUser.hostedEventsWithCompletion { (events: [Event], error: NSError!) -> Void in
+            currentUser.hostedEventsWithCompletion { (events, error) -> Void in
                 if error == nil {
                     // code
                 }
