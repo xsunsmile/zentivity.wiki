@@ -21,6 +21,8 @@
         event.title = "Soup Kitchen"
         event.descript = "Let's serve soup!"
         event.admin = PFUser.currentUser()
+        event.startTime = NSDate()
+        event.endTime = NSDate()
 
          // Set invitedUsernames to set invited relationship!
         event.invitedUsernames = ["awen", "ehuang", "hsun"]
