@@ -29,20 +29,13 @@
             // code
         }
 
-## Hosted Events
+## Events
 
-            let currentUser = PFUser.currentUser() as User
-            currentUser.hostedEventsWithCompletion { (events, error) -> Void in
-                if error == nil {
-                    // code
-                }
+        let currentUser = currentUser as User
+        let type = "admin" // Supported types ["admin", "invited", "confirmed", "declined"]
+        currentUser.eventsWithCompletion(type) { (events, error) -> Void in
+            if error == nil {
+                // code
+                println(events)
             }
-
-## Event Invitations
-
-            let currentUser = PFUser.currentUser() as User
-            currentUser.invitationsWithCompletion { (events, error) -> Void in
-                if error == nil {
-                    // code
-                }
-            }
+        }
