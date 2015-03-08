@@ -44,3 +44,12 @@
                 }
             }
         }
+
+## Create Photo
+
+        let image = UIImage(named: "test.png")
+
+        event.addPhotoWithCompletion(image!, { (success, error) -> Void in
+            // code
+        })
+        
