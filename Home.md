@@ -21,7 +21,9 @@
         event.title = "Soup Kitchen"
         event.descript = "Let's serve soup!"
         event.admin = PFUser.currentUser()
-        event.invitedUsernames = ["awen", "ehuang", "hsun"] // Use this to set the invited relationship!
+
+         // Set invitedUsernames to set invited relationship!
+        event.invitedUsernames = ["awen", "ehuang", "hsun"]
         
         event.saveWithCompletion { (success, error) -> () in
             // code
