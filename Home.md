@@ -31,6 +31,14 @@
             // code
         }
 
+## Update Event
+
+        event.title = "New Title"
+        
+        event.saveWithCompletion { (success, error) -> () in
+            // code
+        }
+
 ## Events
 
         let currentUser = currentUser as User
