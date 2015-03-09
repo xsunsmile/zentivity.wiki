@@ -27,15 +27,7 @@
          // Set invitedUsernames to set invited relationship!
         event.invitedUsernames = ["awen", "ehuang", "hsun"]
         
-        event.saveWithCompletion { (success, error) -> () in
-            // code
-        }
-
-## Update Event
-
-        event.title = "New Title"
-        
-        event.saveWithCompletion { (success, error) -> () in
+        event.createWithCompletion { (success, error) -> () in
             // code
         }
 
@@ -68,5 +60,17 @@
         let text = "This event sucked!"
 
         event.addCommentWithCompletion(text, { (success, error) -> Void in
+            // code
+        })
+
+## Confirm Event
+
+        currentUser.confirmEvent(event, { (success, error) -> Void in
+            // code
+        })
+
+## Decline Event
+
+        currentUser.declineEvent(event, { (success, error) -> Void in
             // code
         })
