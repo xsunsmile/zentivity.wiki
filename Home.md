@@ -10,6 +10,7 @@
         // Photos
         let image1 = UIImage(named: "activity1")
         let image2 = UIImage(named: "activity2")
+        // This method ALWAYS sets photo owner to User.currentUser()
         event.photos = Photo.photosFromImages([image1, image2])
 
          // Set invitedUsernames to set invited relationship!
