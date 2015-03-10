@@ -1,20 +1,3 @@
-## Signup
-
-
-        var user = User()
-        user.username = "Ehuang"
-        user.password = "123456"
-        
-        user.signUpInBackgroundWithBlock { (success, error) -> Void in
-            // code
-        }
-
-## Login
-
-        PFUser.logInWithUsernameInBackground(username: username, password: password) { (user, error) -> Void in
-            // code
-        }
-
 ## Create Event
 
         var event = Event()
@@ -23,9 +6,17 @@
         event.admin = PFUser.currentUser()
         event.startTime = NSDate()
         event.endTime = NSDate()
+        
+        // Set photos
+        // If you want to upload photos
+        let image1 = UIImage(named: "activity1")
+        let image2 = UIImage(named: "activity2")
+        event.photos = Photo.photosFromImages([image1, image2])
+        // If you do not want to upload photos
+        event.photos = []
 
          // Set invitedUsernames to set invited relationship!
-        event.invitedUsernames = ["awen", "ehuang", "hsun"]
+        event.invitedUsernames = ["awen@zendesk.com", "ehuang@zendesk.com", "hsun@zendesk.com"]
         
         event.createWithCompletion { (success, error) -> () in
             // code
@@ -35,7 +26,7 @@
 
         let currentUser = currentUser as User
         
-        // Supported types ["admin", "invited", "confirmed", "declined"]
+        // Supported types ["admin", "invitedUsers", "confirmedUsers", "declinedUsers"]
         let type = "admin" 
         
         currentUser.eventsWithCompletion(type) { (events, error) -> Void in
