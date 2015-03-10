@@ -7,11 +7,13 @@
         event.startTime = NSDate()
         event.endTime = NSDate()
         
-        // Set photos
+        // Photos Relationship
+
         // If you want to upload photos
         let image1 = UIImage(named: "activity1")
         let image2 = UIImage(named: "activity2")
         event.photos = Photo.photosFromImages([image1, image2])
+
         // If you do not want to upload photos
         event.photos = []
 
