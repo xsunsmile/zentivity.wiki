@@ -7,15 +7,10 @@
         event.startTime = NSDate()
         event.endTime = NSDate()
         
-        // Photos Relationship
-
-        // If you want to upload photos
+        // Photos
         let image1 = UIImage(named: "activity1")
         let image2 = UIImage(named: "activity2")
         event.photos = Photo.photosFromImages([image1, image2])
-
-        // If you do not want to upload photos
-        event.photos = []
 
          // Set invitedUsernames to set invited relationship!
         event.invitedUsernames = ["awen@zendesk.com", "ehuang@zendesk.com", "hsun@zendesk.com"]
